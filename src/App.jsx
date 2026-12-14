@@ -9,7 +9,7 @@ function App() {
   const myRouter = createBrowserRouter([
     {
       path: "/",
-      element: <DashboardPage />
+      element: <DashboardPage />,
       errorElement: <errorElement />,
     },
     {
