@@ -29,7 +29,7 @@ export default function BarsDataset(props) {
   return (
     <BarChart
       dataset={dataset.data}
-      xAxis={[{ dataKey: dataset.dataKey CategoryGapRatio: 0.5 }]}
+      xAxis={[{ dataKey: dataset.dataKey, categoryGapRatio: 0.5 }]}
       series={dataset.series}
       {...chartSetting}
     />
