@@ -132,6 +132,11 @@ export const transactions = [
     amount: 160,
     type: "Expense",
     icon: <Icon.Gamepad />,
+    arrow: (
+      <div className="text-special-red">
+        <Icon.ArrowUp size={16} />
+      </div>
+    ),
   },
   {
     id: 2,
@@ -143,6 +148,11 @@ export const transactions = [
     amount: 20,
     type: "Expense",
     icon: <Icon.Shopping />,
+    arrow: (
+      <div className="text-special-green">
+        <Icon.ArrowDown size={16} />
+      </div>
+    ),
   },
   {
     id: 3,
