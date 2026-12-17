@@ -1,15 +1,15 @@
-import React, { useContext, useState } from "react";
-import Child from "./Child";
-import { CounterContext } from "../context/counterContext";
-
 // Component Parent
+import React, { useState } from "react";
+import Child from "./Child";
+
 function Parent() {
-  const { count } = useContext(CounterContext);
+  const [count, setCount] = useState(0);
 
   return (
-    <div className="p-10 bg-gray-200 text-2xl">
-      Parent, count : {count}
-      <Child />
+    <div>
+      <p>Nilai count di Parent: {count}</p>
+      <Child count={count} />
+      <button onClick={() => setCount(count + 1)}>Tambah</button>
     </div>
   );
 }

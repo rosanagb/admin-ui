@@ -5,7 +5,7 @@ import FormSignIn from "../components/Fragments/FormSignIn";
 function signIn() {
   return (
     <AuthLayout>
-      <FormsignIn />
+      <FormSignIn />
     </AuthLayout>
   );
 }
